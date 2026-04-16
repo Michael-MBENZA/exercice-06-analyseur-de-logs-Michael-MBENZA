@@ -1,0 +1,115 @@
+2026-04-15 09:59:58 [INFO] Démarrage du système de monitoring...
+2026-04-15 10:00:01 [INFO] Initialisation du pipeline d'entraînement IA...
+2026-04-15 10:00:05 [INFO] Chargement du dataset depuis data.gouv.fr...
+2026-04-15 10:00:12 [WARNING] Performance : Latence réseau élevée lors du téléchargement.
+2026-04-15 10:00:20 [INFO] Vérification de l'intégrité des données téléchargées.
+2026-04-15 10:00:25 [INFO] Données valides : 98.7%.
+2026-04-15 10:00:30 [INFO] Début du prétraitement des données (Data Cleaning).
+2026-04-15 10:00:45 [ERROR] Valeur manquante (NaN) détectée à la ligne 4502.
+2026-04-15 10:01:10 [INFO] Suppression des valeurs manquantes.
+2026-04-15 10:01:20 [INFO] Normalisation des features numériques.
+2026-04-15 10:01:45 [INFO] Encodage des variables catégorielles.
+2026-04-15 10:02:00 [WARNING] Valeur aberrante détectée dans la colonne 'age'.
+2026-04-15 11:05:50 [ERROR] Erreur lors de la fermeture du fichier de logs.
+2026-04-15 10:02:15 [INFO] Correction des valeurs aberrantes.
+2026-04-15 11:02:40 [ERROR] Problème de décodage UTF-8 dans le fichier source.
+2026-04-15 10:02:30 [INFO] Séparation du dataset en train/test.
+2026-04-15 10:02:45 [INFO] Chargement du modèle YOLOv8 sur GPU:0.
+2026-04-15 10:03:00 [CRITICAL] Mémoire GPU saturée (Out of Memory). Tentative de récupération...
+2026-04-15 10:03:20 [INFO] Redémarrage de l'entraînement avec une taille de batch réduite.
+2026-04-15 10:03:40 [INFO] Initialisation de l'entraînement, batch_size=16.
+2026-04-15 10:04:00 [INFO] Époque 1/50 : Loss = 0.4523
+2026-04-15 10:05:10 [INFO] Époque 2/50 : Loss = 0.3981
+2026-04-15 10:06:20 [INFO] Époque 3/50 : Loss = 0.3540
+2026-04-15 10:07:30 [INFO] Époque 4/50 : Loss = 0.3125
+2026-04-15 10:08:40 [INFO] Époque 5/50 : Loss = 0.2890
+2026-04-15 10:09:50 [WARNING] Diminution lente de la loss, possible surapprentissage.
+2026-04-15 10:10:00 [INFO] Époque 6/50 : Loss = 0.2751
+2026-04-15 10:11:10 [INFO] Époque 7/50 : Loss = 0.2632
+2026-04-15 10:12:20 [INFO] Époque 8/50 : Loss = 0.2550
+2026-04-15 10:13:30 [INFO] Époque 9/50 : Loss = 0.2498
+2026-04-15 10:14:40 [INFO] Époque 10/50 : Loss = 0.2452
+2026-04-15 10:15:50 [ERROR] Échec de l'écriture de la sauvegarde (Checkpoint) : Espace disque insuffisant.
+2026-04-15 10:16:00 [INFO] Libération d'espace disque temporaire.
+2026-04-15 10:16:20 [INFO] Sauvegarde réussie après nettoyage.
+2026-04-15 10:17:30 [INFO] Époque 11/50 : Loss = 0.2410
+2026-04-15 10:18:40 [INFO] Époque 12/50 : Loss = 0.2375
+2026-04-15 10:19:50 [INFO] Époque 13/50 : Loss = 0.2342
+2026-04-15 10:21:00 [INFO] Époque 14/50 : Loss = 0.2310
+2026-04-15 10:22:10 [INFO] Époque 15/50 : Loss = 0.2280
+2026-04-15 10:23:20 [WARNING] GPU température élevée (85°C).
+2026-04-15 10:24:30 [INFO] Époque 16/50 : Loss = 0.2251
+2026-04-15 10:25:40 [INFO] Époque 17/50 : Loss = 0.2223
+2026-04-15 10:26:50 [INFO] Époque 18/50 : Loss = 0.2196
+2026-04-15 10:28:00 [INFO] Époque 19/50 : Loss = 0.2170
+2026-04-15 10:29:10 [INFO] Époque 20/50 : Loss = 0.2145
+2026-04-15 10:30:20 [ERROR] Problème d'accès au fichier de logs.
+2026-04-15 10:31:30 [INFO] Reprise de l'entraînement après incident.
+2026-04-15 10:32:40 [INFO] Époque 21/50 : Loss = 0.2121
+2026-04-15 11:02:00 [ERROR] Division par zéro détectée dans la fonction de normalisation.
+2026-04-15 10:33:50 [INFO] Époque 22/50 : Loss = 0.2098
+2026-04-15 10:35:00 [INFO] Époque 23/50 : Loss = 0.2076
+2026-04-15 10:36:10 [INFO] Époque 24/50 : Loss = 0.2055
+2026-04-15 10:37:20 [INFO] Époque 25/50 : Loss = 0.2035
+2026-04-15 10:38:30 [WARNING] Validation accuracy en baisse.
+2026-04-15 10:39:40 [INFO] Ajustement du learning rate.
+2026-04-15 10:40:50 [INFO] Époque 26/50 : Loss = 0.2016
+2026-04-15 10:42:00 [INFO] Époque 27/50 : Loss = 0.1998
+2026-04-15 10:43:10 [INFO] Époque 28/50 : Loss = 0.1981
+2026-04-15 10:44:20 [INFO] Époque 29/50 : Loss = 0.1965
+2026-04-15 10:45:30 [INFO] Époque 30/50 : Loss = 0.1950
+2026-04-15 10:46:40 [ERROR] Problème de synchronisation avec le serveur distant.
+2026-04-15 10:47:50 [INFO] Nouvelle tentative de synchronisation.
+2026-04-15 10:49:00 [INFO] Époque 31/50 : Loss = 0.1936
+2026-04-15 10:50:10 [INFO] Époque 32/50 : Loss = 0.1923
+2026-04-15 10:51:20 [INFO] Époque 33/50 : Loss = 0.1911
+2026-04-15 10:52:30 [INFO] Époque 34/50 : Loss = 0.1900
+2026-04-15 10:53:40 [INFO] Époque 35/50 : Loss = 0.1890
+2026-04-15 10:54:50 [WARNING] CPU usage > 95%.
+2026-04-15 10:56:00 [INFO] Époque 36/50 : Loss = 0.1881
+2026-04-15 10:57:10 [INFO] Époque 37/50 : Loss = 0.1873
+2026-04-15 10:58:20 [INFO] Époque 38/50 : Loss = 0.1866
+2026-04-15 10:59:30 [INFO] Époque 39/50 : Loss = 0.1860
+2026-04-15 11:00:40 [CRITICAL] Surchauffe processeur détectée (> 90°C). Arrêt de sécurité.
+2026-04-15 11:00:41 [INFO] Fin du processus avec code d'erreur 1.
+2026-04-15 11:01:00 [ERROR] Timeout lors de la connexion à la base de données.
+2026-04-15 11:01:10 [ERROR] Fichier de configuration introuvable.
+2026-04-15 11:01:20 [ERROR] Erreur de parsing JSON dans le fichier d'entrée.
+2026-04-15 11:01:30 [ERROR] Accès refusé au répertoire de sortie.
+2026-04-15 11:01:40 [ERROR] Problème d'allocation mémoire lors du chargement du batch.
+2026-04-15 11:01:50 [ERROR] Erreur d'index hors limites dans la boucle d'entraînement.
+2026-04-15 11:02:10 [ERROR] Fichier de labels manquant pour la validation.
+2026-04-15 11:02:20 [ERROR] Erreur lors de la sauvegarde du modèle : Permission refusée.
+2026-04-15 11:02:30 [ERROR] Format de données inattendu dans la colonne 'score'.
+2026-04-15 11:02:50 [ERROR] Erreur lors de la récupération des métriques d'entraînement.
+2026-04-15 11:03:00 [ERROR] Fichier temporaire corrompu détecté.
+2026-04-15 11:03:10 [ERROR] Erreur de segmentation lors de l'accès à la mémoire GPU.
+2026-04-15 11:03:20 [ERROR] Problème de synchronisation des threads d'entraînement.
+2026-04-15 11:03:30 [ERROR] Erreur lors de la génération du rapport final.
+2026-04-15 11:03:40 [ERROR] Fichier de logs verrouillé par un autre processus.
+2026-04-15 11:03:50 [ERROR] Erreur d'importation du module 'torch'.
+2026-04-15 11:04:00 [ERROR] Problème de compatibilité de version CUDA.
+2026-04-15 11:04:10 [ERROR] Erreur lors de la lecture du fichier de validation.
+2026-04-15 11:04:20 [ERROR] Problème d'accès réseau à l'API externe.
+2026-04-15 11:04:30 [ERROR] Erreur lors de la conversion des types de données.
+2026-04-15 11:04:40 [ERROR] Fichier d'hyperparamètres manquant.
+2026-04-15 11:04:50 [ERROR] Erreur lors de la création du DataLoader.
+2026-04-15 11:05:00 [ERROR] Problème de lecture du fichier CSV d'entrée.
+2026-04-15 11:05:10 [ERROR] Erreur lors de l'initialisation du logger.
+2026-04-15 11:05:20 [ERROR] Problème de format dans le fichier YAML de configuration.
+2026-04-15 11:05:30 [ERROR] Erreur lors de la compilation du modèle custom.
+2026-04-15 11:05:40 [ERROR] Problème d'accès à la ressource GPU partagée.
+2026-04-15 10:00:01 [INFO] Initialisation du pipeline d'entraînement IA...
+2026-04-15 10:00:05 [INFO] Chargement du dataset depuis data.gouv.fr...
+2026-04-15 10:00:12 [WARNING] Performance : Latence réseau élevée lors du téléchargement.
+2026-04-15 10:01:45 [INFO] Début du prétraitement des données (Data Cleaning).
+2026-04-15 10:02:30 [ERROR] Valeur manquante (NaN) détectée à la ligne 4502.
+2026-04-15 10:05:10 [INFO] Chargement du modèle YOLOv8 sur GPU:0.
+2026-04-15 10:05:12 [CRITICAL] Mémoire GPU saturée (Out of Memory). Tentative de récupération...
+2026-04-15 10:06:01 [INFO] Redémarrage de l'entraînement avec une taille de batch réduite.
+2026-04-15 10:15:22 [INFO] Époque 1/50 : Loss = 0.4523
+2026-04-15 10:25:40 [INFO] Époque 2/50 : Loss = 0.3981
+2026-04-15 10:30:15 [ERROR] Échec de l'écriture de la sauvegarde (Checkpoint) : Espace disque insuffisant.
+2026-04-15 10:35:00 [INFO] Époque 3/50 : Loss = 0.3540
+2026-04-15 10:42:12 [CRITICAL] Surchauffe processeur détectée (> 90°C). Arrêt de sécurité.
+2026-04-15 10:42:13 [INFO] Fin du processus avec code d'erreur 1.

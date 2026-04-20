@@ -1,0 +1,46 @@
+2026-04-15 10:00:45 [ERROR] Valeur manquante (NaN) détectée à la ligne 4502.
+2026-04-15 11:05:50 [ERROR] Erreur lors de la fermeture du fichier de logs.
+2026-04-15 11:02:40 [ERROR] Problème de décodage UTF-8 dans le fichier source.
+2026-04-15 10:03:00 [CRITICAL] Mémoire GPU saturée (Out of Memory). Tentative de récupération...
+2026-04-15 10:15:50 [ERROR] Échec de l'écriture de la sauvegarde (Checkpoint) : Espace disque insuffisant.
+2026-04-15 10:30:20 [ERROR] Problème d'accès au fichier de logs.
+2026-04-15 11:02:00 [ERROR] Division par zéro détectée dans la fonction de normalisation.
+2026-04-15 10:46:40 [ERROR] Problème de synchronisation avec le serveur distant.
+2026-04-15 11:00:40 [CRITICAL] Surchauffe processeur détectée (> 90°C). Arrêt de sécurité.
+2026-04-15 11:01:00 [ERROR] Timeout lors de la connexion à la base de données.
+2026-04-15 11:01:10 [ERROR] Fichier de configuration introuvable.
+2026-04-15 11:01:20 [ERROR] Erreur de parsing JSON dans le fichier d'entrée.
+2026-04-15 11:01:30 [ERROR] Accès refusé au répertoire de sortie.
+2026-04-15 11:01:40 [ERROR] Problème d'allocation mémoire lors du chargement du batch.
+2026-04-15 11:01:50 [ERROR] Erreur d'index hors limites dans la boucle d'entraînement.
+2026-04-15 11:02:10 [ERROR] Fichier de labels manquant pour la validation.
+2026-04-15 11:02:20 [ERROR] Erreur lors de la sauvegarde du modèle : Permission refusée.
+2026-04-15 11:02:30 [ERROR] Format de données inattendu dans la colonne 'score'.
+2026-04-15 11:02:50 [ERROR] Erreur lors de la récupération des métriques d'entraînement.
+2026-04-15 11:03:00 [ERROR] Fichier temporaire corrompu détecté.
+2026-04-15 11:03:10 [ERROR] Erreur de segmentation lors de l'accès à la mémoire GPU.
+2026-04-15 11:03:20 [ERROR] Problème de synchronisation des threads d'entraînement.
+2026-04-15 11:03:30 [ERROR] Erreur lors de la génération du rapport final.
+2026-04-15 11:03:40 [ERROR] Fichier de logs verrouillé par un autre processus.
+2026-04-15 11:03:50 [ERROR] Erreur d'importation du module 'torch'.
+2026-04-15 11:04:00 [ERROR] Problème de compatibilité de version CUDA.
+2026-04-15 11:04:10 [ERROR] Erreur lors de la lecture du fichier de validation.
+2026-04-15 11:04:20 [ERROR] Problème d'accès réseau à l'API externe.
+2026-04-15 11:04:30 [ERROR] Erreur lors de la conversion des types de données.
+2026-04-15 11:04:40 [ERROR] Fichier d'hyperparamètres manquant.
+2026-04-15 11:04:50 [ERROR] Erreur lors de la création du DataLoader.
+2026-04-15 11:05:00 [ERROR] Problème de lecture du fichier CSV d'entrée.
+2026-04-15 11:05:10 [ERROR] Erreur lors de l'initialisation du logger.
+2026-04-15 11:05:20 [ERROR] Problème de format dans le fichier YAML de configuration.
+2026-04-15 11:05:30 [ERROR] Erreur lors de la compilation du modèle custom.
+2026-04-15 11:05:40 [ERROR] Problème d'accès à la ressource GPU partagée.
+2026-04-15 10:02:30 [ERROR] Valeur manquante (NaN) détectée à la ligne 4502.
+2026-04-15 10:05:12 [CRITICAL] Mémoire GPU saturée (Out of Memory). Tentative de récupération...
+2026-04-15 10:30:15 [ERROR] Échec de l'écriture de la sauvegarde (Checkpoint) : Espace disque insuffisant.
+2026-04-15 10:42:12 [CRITICAL] Surchauffe processeur détectée (> 90°C). Arrêt de sécurité.
+
+----------------------------------------
+RAPPORT GÉNÉRÉ LE : 20/04/2026 à 05:42:14
+NOMBRE TOTAL D'ERREURS TROUVÉES : 40
+FICHIER SOURCE ANALYSÉ : log.txt
+----------------------------------------
